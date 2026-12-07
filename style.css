@@ -823,6 +823,10 @@ h1 {
   height: auto;
 }
 
+.step-images img.tutorial-camera-image {
+  max-height: 200px;
+}
+
 .step-placeholder {
   width: 100%;
   display: grid;
